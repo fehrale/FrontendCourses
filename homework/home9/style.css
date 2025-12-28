@@ -1,0 +1,38 @@
+body {
+    margin: 0;
+    padding: 0;
+}
+
+h1 {
+    border: 1px solid #000;
+    /* background-color: rgb(89, 150, 150); */
+    width: 600px;
+    height: 150px;
+}
+
+.head1 {
+    /* padding - от границ блока до текста */
+    /* margin - внешний отступ */
+    /* при пересечении больше тот margin, у которого ззначение больше */
+    margin: 20px;
+
+}
+
+.head2 {
+    margin-top: 10px;
+}
+
+span {
+    border: 1px solid #000;
+    height: 100px;
+    /* не работают для строчных */
+}
+
+.span1 {
+    margin: 50px 50px 40px 50px;
+}
+
+.span2 {
+    margin-left: 50px;
+    padding: 5px;
+}

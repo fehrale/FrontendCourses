@@ -1,0 +1,61 @@
+body {
+  background-color: bisque;
+}
+
+h1 {
+  box-shadow: 0 0 10px 5px red;
+  color: lightblue;
+  font-size: 22px;
+}
+h1 span {
+  background-color: lightpink;
+}
+
+p {
+  box-shadow: 0 0 10px 5px green;
+  color: red;
+}
+p:hover {
+  background-color: cornflowerblue;
+}
+p b {
+  color: violet;
+  font-size: 44px;
+}
+p b:active {
+  background-color: aqua;
+}
+
+.wrap .item-1 {
+  color: green;
+}
+.wrap .item-2 {
+  color: blue;
+}
+.wrap .item-3 {
+  color: green;
+}
+.wrap .item-4 {
+  color: red;
+}
+.wrap .item-5 {
+  color: green;
+}
+
+.box a {
+  border-radius: 20px;
+  background-color: goldenrod;
+  padding: 5px 15px;
+  text-decoration: none;
+  color: black;
+  display: inline-block;
+}
+.box button {
+  border-radius: 20px;
+  background-color: red;
+  padding: 5px 15px;
+  border: none;
+  cursor: pointer;
+}
+
+/*# sourceMappingURL=output.css.map */

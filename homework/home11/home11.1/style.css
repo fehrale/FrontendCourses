@@ -1,0 +1,44 @@
+.list1 {
+    list-style: none;
+    padding-left: 0;
+    border: 1px solid red;
+    /* маржин ауто - ставит по бокам одинаковые отступы. идет в коллабе с дисплэй блок или с размерами (ширина, высота) */
+    margin: 0px auto;
+    width: 250px;
+    text-align: center;
+}
+
+.list1 a {
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.list1 a:hover {
+    background-color: red;
+    color: white;
+    text-decoration: none;
+    display: block;
+}
+
+.list2 {
+    list-style: none;
+    padding-left: 0;
+}
+
+.list2 li {
+    display: inline-block;
+    background-color: rgb(92, 90, 90)
+}
+
+.list2 a {
+    color: white;
+    text-decoration: none;
+    display: inline-block;
+    padding: 5px 10px;
+}
+
+.list2 a:hover {
+    background-color: orange;
+}

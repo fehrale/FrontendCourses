@@ -1,0 +1,134 @@
+body,
+* {
+  margin: 0 auto;
+  padding: 0;
+  font-family: "Montserrat", sans-serif;
+  color: #334155;
+}
+body header,
+* header {
+  width: 100%;
+}
+body .container,
+* .container {
+  border: 1px solid red;
+  width: 1920px;
+  height: 1000px;
+  font-size: 16px;
+}
+body .header-top,
+* .header-top {
+  border: 1px solid green;
+}
+body .header-top img,
+* .header-top img {
+  margin-left: 262px;
+}
+body .header-top .menu,
+* .header-top .menu {
+  border: 1px solid black;
+  list-style: none;
+  width: 600px;
+  display: inline-block;
+  vertical-align: middle;
+  font-size: 14px;
+  margin: 0px 243px;
+  margin-bottom: 25px;
+}
+body .header-top .menu li,
+* .header-top .menu li {
+  display: inline-block;
+  margin-right: 20px;
+}
+body .header-top .menu li a,
+* .header-top .menu li a {
+  text-decoration: none;
+}
+body .header-top .menu li:nth-child(6),
+* .header-top .menu li:nth-child(6) {
+  margin-right: none;
+}
+body .header-top .btn a,
+* .header-top .btn a {
+  text-decoration: none;
+  margin: 14px 12px;
+  line-height: 40px;
+  width: 100%;
+  color: #FFFFFF;
+}
+body .header-top .btn,
+* .header-top .btn {
+  border: none;
+  display: inline-block;
+  font-size: 15px;
+  vertical-align: middle;
+  margin-bottom: 27px;
+  border-radius: 20px;
+  background-color: #8081BD;
+  width: 250px;
+  height: 40px;
+  text-align: center;
+}
+body .header-center .info-table,
+* .header-center .info-table {
+  border: 1px solid red;
+  width: 1420px;
+  height: 280px;
+  margin: 250px;
+}
+body .header-center .info-table .item-1,
+* .header-center .info-table .item-1 {
+  background-color: #F6B31F;
+  width: 76px;
+  height: 76px;
+}
+body .header-center .info-table .item-2,
+* .header-center .info-table .item-2 {
+  background-color: #F3ACC8;
+  width: 76px;
+  height: 76px;
+}
+body .header-center .info-table .item-3,
+* .header-center .info-table .item-3 {
+  background-color: #8081BD;
+  width: 76px;
+  height: 76px;
+}
+body .header-center .info-table .item-4,
+* .header-center .info-table .item-4 {
+  background-color: #8081BD;
+  width: 76px;
+  height: 76px;
+}
+body .header-center .info-table .item-5,
+* .header-center .info-table .item-5 {
+  background-color: #F6B31F;
+  width: 76px;
+  height: 76px;
+}
+body .header-center .info-table .item-6,
+* .header-center .info-table .item-6 {
+  background-color: #F3ACC8;
+  width: 76px;
+  height: 76px;
+}
+body .header-center .info-table .item-7,
+* .header-center .info-table .item-7 {
+  background-color: #F3ACC8;
+  width: 76px;
+  height: 76px;
+}
+body .header-center .info-table .item-8,
+* .header-center .info-table .item-8 {
+  background-color: #8081BD;
+  width: 76px;
+  height: 76px;
+}
+body .header-center .info-table .item-9,
+* .header-center .info-table .item-9 {
+  background-color: #F6B31F;
+  width: 76px;
+  height: 76px;
+}
+
+/*# sourceMappingURL=output.css.map */

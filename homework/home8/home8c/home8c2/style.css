@@ -1,0 +1,11 @@
+#p_1::first-line {
+    color: red;
+}
+
+.s_1 {
+    color: blue;
+}
+
+span~span {
+    color: green;
+}

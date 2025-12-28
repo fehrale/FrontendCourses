@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Slider</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <input type="radio" name="control" id="control1" checked>
+        <input type="radio" name="control" id="control2">
+        <input type="radio" name="control" id="control3">
+        <input type="radio" name="control" id="control4">
+
+        <div class="slides">
+            <div class="slide slide1"></div>
+            <div class="slide slide2"></div>
+            <div class="slide slide3"></div>
+            <div class="slide slide4"></div>
+        </div>
+
+        <div class="arrows">
+            <div class=" controls-slides controls-slide1">
+                <label for="control4">
+                    <i class="arrow arrow-prev fa-solid fa-arrow-left"></i>
+                </label>
+                <label for="control2">
+                    <i class="arrow arrow-next fa-solid fa-arrow-right"></i>
+                </label>
+            </div>
+
+            <div class="controls-slides controls-slide2">
+                <label for="control1">
+                    <i class="arrow arrow-prev fa-solid fa-arrow-left"></i>
+                </label>
+                <label for="control3">
+                    <i class="arrow arrow-next fa-solid fa-arrow-right"></i>
+                </label>
+            </div>
+            <div class=" controls-slides controls-slide3">
+                <label for="control2">
+                    <i class="arrow arrow-prev fa-solid fa-arrow-left"></i>
+                </label>
+                <label for="control4">
+                    <i class="arrow arrow-next fa-solid fa-arrow-right"></i>
+                </label>
+            </div>
+            <div class="controls-slides controls-slide4">
+                <label for="control3">
+                    <i class="arrow arrow-prev fa-solid fa-arrow-left"></i>
+                </label>
+                <label for="control1">
+                    <i class="arrow arrow-next fa-solid fa-arrow-right"></i>
+                </label>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>

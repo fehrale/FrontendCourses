@@ -1,0 +1,18 @@
+ul {
+    list-style: none;
+    margin: 0px auto;
+    width: 300px;
+}
+
+a {
+    text-decoration: none;
+    color: grey;
+}
+
+i {
+    margin: 5px;
+}
+
+a:hover {
+    color: red;
+}

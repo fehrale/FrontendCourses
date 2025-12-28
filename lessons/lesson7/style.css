@@ -1,0 +1,49 @@
+h1 {
+    color: lightgreen;
+}
+
+.mew {
+    color: lightpink
+}
+
+.back {
+    background-image: none;
+}
+
+h5 {
+    color: hotpink;
+}
+
+/* Выбирает элементы <b>, которые являются прямыми дочерними элементами <p> */
+/* p>b {
+    color: gold;
+}
+
+/*Выбирает элемент <b>, который находится непосредственно после элемента <s> внутри <p>*/
+/* p s+b {
+    color: aquamarine;
+}
+/*Выбирает все элементы <b>, которые находятся после элемента <p> (на том же уровне вложенности)*/
+/* p~b {
+    color: cornflowerblue;
+}
+*/
+ul {
+    list-style: none;
+    padding: 0px;
+}
+
+nav a {
+    color: black;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-weight: bold;
+    text-shadow: 0px 5px 10px blueviolet;
+}
+
+nav a:hover {
+    color: red;
+    font-style: italic;
+    border: 1px double blue;
+    padding-bottom: 5px;
+}

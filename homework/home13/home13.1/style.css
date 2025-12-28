@@ -1,0 +1,100 @@
+.container {
+    margin: 0 auto;
+    padding: 20px;
+    width: 400px;
+    color: #000;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+form {
+    font-size: 0;
+    width: 100%;
+}
+
+h1 {
+    margin-bottom: 10px;
+}
+
+p {
+    font-size: 18px;
+    color: rgb(0, 0, 0, 40%);
+    margin-bottom: 20px;
+    line-height: 35px;
+}
+
+.first-el,
+.second-el {
+    display: inline-block;
+    width: 50%;
+    vertical-align: top;
+    box-sizing: border-box;
+    padding: 5px;
+    margin-bottom: 5px;
+}
+
+/* ВАЖНО: Добавляем размер шрифта для всех полей ввода */
+.first-el,
+.second-el,
+.third-el,
+.forth-el {
+    font-size: 14px;
+}
+
+.third-el,
+.forth-el {
+    margin-bottom: 10px;
+    margin-left: 5px;
+}
+
+/* Явно задаем размер шрифта для самих полей ввода */
+input,
+select,
+textarea {
+    font-size: 14px;
+    width: 100%;
+    /* Изменил с 200px на 100% для адаптивности */
+    height: 35px;
+    /* Увеличил высоту для лучшего вида */
+    box-sizing: border-box;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    margin-top: 5px;
+}
+
+textarea {
+    height: 100px;
+    resize: vertical;
+}
+
+.third-el option:first-child {
+    color: rgb(0, 0, 0, 40%);
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    font-size: 14px;
+    /* Явно задаем размер шрифта */
+}
+
+.submit-btn {
+    display: block;
+    width: 100%;
+    padding: 12px 0;
+    background: #295be7;
+    color: white;
+    font-size: 16px;
+    /* Увеличил размер шрифта кнопки */
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+/* Убираем padding у кнопки в общем правиле */
+.submit-btn {
+    padding: 12px 0;
+}

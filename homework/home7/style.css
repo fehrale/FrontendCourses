@@ -1,0 +1,76 @@
+/* что более конкретно указывает на элемент, то и выигрывает */
+label {
+    color: darkblue;
+}
+
+.text {
+    color: aqua;
+}
+
+.common {
+    color: darkcyan;
+}
+
+.italic {
+    font-style: italic;
+    /* font-weight: inherit; */
+    text-decoration: line-through;
+    letter-spacing: 5px;
+    word-spacing: 5px;
+}
+
+.italic:first-line {
+    color: magenta;
+}
+
+.italic::first-letter {
+    color: crimson;
+    font-weight: bold;
+}
+
+span {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+h6 {
+    /* text-shadow: 10px 10px 5px black; */
+    line-height: 30px;
+    /* красная строка */
+    /* text-indent: 20px; */
+    /* выравнивание */
+    text-align: left;
+}
+
+i {
+    font-size: 62px;
+    vertical-align: middle;
+}
+
+.box1 {
+    width: 300px;
+    height: 150px;
+    border: 5px solid black;
+    border: 5px dashed black;
+    border: 5px dotted black;
+    border: 30px inset black;
+}
+
+.box2 {
+    /* padding: 30px; */
+    margin: 30px;
+    border: 5px solid black;
+    /* значения по циферблату: вверх право низ лево */
+    padding: 20px 50px 40px 30px;
+    margin: 20px 0px 20px 0px;
+}
+
+.box3 {
+    border: 5px solid pink;
+    box-sizing: border-box;
+    width: 300px;
+    height: 250px;
+    padding: 20px;
+    overflow: scroll;
+    /* обрезка */
+    /* overflow: hidden; */
+}

@@ -1,0 +1,30 @@
+.box {
+    width: 490px;
+    height: 325px;
+    padding: 5px;
+    background-color: rgb(80, 78, 78);
+}
+
+.firstStr>div {
+    display: inline-block;
+    width: 150px;
+    height: 150px;
+    text-align: center;
+    background-color: rgb(35, 35, 35);
+    margin: 5px;
+}
+
+.secondStr>div {
+    display: inline-block;
+    width: 150px;
+    height: 150px;
+    text-align: center;
+    background-color: rgb(35, 35, 35);
+    margin: 5px;
+}
+
+label {
+    color: white;
+    line-height: 150px;
+    margin: 0;
+}

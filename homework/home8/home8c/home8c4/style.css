@@ -1,0 +1,17 @@
+/* при наведении меняется цвет */
+em:hover {
+    color: orange;
+}
+
+p::first-letter {
+    color: blue;
+}
+
+p::first-line {
+    color: red;
+}
+
+/* после того, как посетили, меняется цвет */
+a:visited {
+    color: green;
+}

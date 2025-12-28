@@ -1,0 +1,28 @@
+ul {
+    list-style: none;
+    margin: 0px auto;
+    width: 400px;
+    background-color: rgb(41, 41, 41);
+}
+
+li {
+    display: inline-block;
+    padding: 10px;
+}
+
+a {
+    text-decoration: none;
+    color: white;
+}
+
+a:hover {
+    text-shadow:
+        0 0 5px rgb(203, 43, 25),
+        0 0 10px rgb(203, 43, 25),
+        0 0 15px rgb(203, 43, 25),
+        0 0 20px rgb(203, 43, 25);
+    color: #fff;
+    border-top: 1px solid violet;
+    border-bottom: 1px solid violet;
+    padding: 5px;
+}

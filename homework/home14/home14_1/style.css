@@ -1,0 +1,160 @@
+body {
+    background-color: #333;
+}
+
+.container {
+    width: 800px;
+    height: 600px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    overflow: hidden;
+}
+
+input {
+    position: absolute;
+    bottom: 15px;
+    left: 50%;
+    transform: translateX(-50%);
+    appearance: none;
+    width: 15px;
+    height: 15px;
+    background-color: transparent;
+    border-radius: 50%;
+    cursor: pointer;
+    z-index: 1;
+}
+
+input:checked {
+    background-color: #efefef;
+}
+
+input::after {
+    content: '';
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    border: 2px solid #efefef;
+    top: 50%;
+    left: 49%;
+    transform: translate(-50%, -50%);
+}
+
+#control1 {
+    left: 45%;
+}
+
+#control2 {
+    left: 49%;
+}
+
+#control3 {
+    left: 53%;
+}
+
+#control4 {
+    left: 57%;
+}
+
+/* div > span - span внутри div СТРОГО СРАЗУ 
+    div + span - span сразу после div СТРОГО СРАЗУ
+    div ~ span - любые span после div (<div></div><p></p><span></span>) НЕОБЯЗАТЕЛЬНО СРАЗУ*/
+
+#control1:checked~.slides {
+    transform: translateX(0px);
+}
+
+#control2:checked~.slides {
+    transform: translateX(-500px);
+}
+
+#control3:checked~.slides {
+    transform: translateX(-1500px);
+}
+
+#control4:checked~.slides {
+    transform: translateX(-2000px);
+}
+
+.slides {
+    height: inherit;
+    width: 3200px;
+    transition: 0.5s;
+}
+
+.slide {
+    background-size: cover;
+    /* background-position: горизонт вертикаль; */
+    /* height: inherit; */
+    display: inline-block;
+    height: 100%;
+    /* Занимает всю высоту контейнера */
+    width: 800px;
+    /* Ширина одного слайда равна ширине контейнера */
+    margin-right: -5px;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.slide1 {
+    background-image: url(https://i.pinimg.com/originals/6a/62/dc/6a62dcb02013bb799e753f84a2e047e4.jpg);
+}
+
+.slide2 {
+    background-image: url(https://i.pinimg.com/736x/d1/b4/3d/d1b43daac08a2caee62222a51a3b598c.jpg);
+}
+
+.slide3 {
+    background-image: url(https://i.pinimg.com/originals/75/4e/ca/754ecac07852edac96fef13803cb3a9b.jpg);
+    background-position: 0 20%;
+}
+
+.slide4 {
+    background-image: url(https://kuban24.tv/wp-content/uploads/2023/07/photo_2023-07-18_13-12-43.jpg);
+    margin-right: 0;
+}
+
+.arrow {
+    color: white;
+    position: absolute;
+    top: 50%;
+    font-size: 50px;
+    transform: translateY(-50%);
+    cursor: pointer;
+}
+
+.arrow:hover {
+    transform: scale(1.5);
+}
+
+.arrow-next {
+    transform-origin: right 50px;
+    right: 0;
+}
+
+.arrow-prev {
+    transform-origin: left 50px;
+    left: 0;
+}
+
+.controls-slides {
+    display: none;
+}
+
+#control1:checked~.arrows .controls-slide1 {
+    display: block;
+}
+
+#control2:checked~.arrows .controls-slide2 {
+    display: block;
+}
+
+#control3:checked~.arrows .controls-slide3 {
+    display: block;
+}
+
+#control4:checked~.arrows .controls-slide4 {
+    display: block;
+}

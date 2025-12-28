@@ -1,0 +1,42 @@
+img {
+    width: 15px;
+}
+
+label {
+    font-family: sans-serif;
+}
+
+.phrase1 {
+    font-size: 10px;
+    font-weight: bold;
+    display: block;
+}
+
+.phrase2 {
+    color: red;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+span {
+    color: red;
+    font-size: 20px;
+}
+
+.phrase3 {
+    font-weight: bold;
+    font-size: 12px;
+}
+
+.discount {
+    display: inline-block;
+    border: 1px solid red;
+    border-style: dashed;
+    width: 80px;
+    text-align: center;
+}
+
+.text {
+    width: 45%;
+    display: inline-block;
+}

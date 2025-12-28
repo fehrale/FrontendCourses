@@ -1,0 +1,138 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background: #777;
+}
+
+.container {
+    border: 1px solid red;
+    position: relative;
+    width: 500px;
+    height: 500px;
+    margin: 40%;
+}
+
+.container input {
+    border: 1px solid red;
+    position: absolute;
+    appearance: none;
+    width: 9px;
+    height: 9px;
+    background: rgba(255, 255, 255, 0.452);
+    border-radius: 50%;
+    cursor: pointer;
+    bottom: 13.5px;
+    z-index: 1;
+}
+
+.container input:checked {
+    background: #fff;
+    bottom: 13.5px;
+    width: 13px;
+    height: 13px;
+}
+
+#control1 {
+    left: 45%;
+}
+
+#control2 {
+    left: 48%;
+}
+
+#control3 {
+    left: 51%;
+}
+
+#control4 {
+    left: 54%;
+}
+
+#control5 {
+    left: 57%;
+}
+
+.slide1 {
+    background-color: #0eaa9d;
+    background-image: url(https://cdn-icons-png.flaticon.com/128/833/833281.png);
+}
+
+.slide2 {
+    background-color: #2993df;
+    background-image: url(https://cdn-icons-png.flaticon.com/128/900/900797.png);
+}
+
+.slide3 {
+    background-color: #a064ba;
+    background-image: url(https://cdn-icons-png.flaticon.com/128/3832/3832512.png);
+}
+
+.slide4 {
+    background-color: #0eaa9d;
+    background-image: url(https://cdn-icons-png.flaticon.com/128/7601/7601877.png);
+}
+
+.slide5 {
+    background-color: #f55a3b;
+    background-image: url(https://cdn-icons-png.flaticon.com/128/11136/11136843.png);
+}
+
+#control1:checked~.slides {
+    transform: translateX(0px);
+}
+
+#control2:checked~.slides {
+    transform: translateX(-500px);
+}
+
+#control3:checked~.slides {
+    transform: translateX(-1000px);
+}
+
+#control4:checked~.slides {
+    transform: translateX(-1500px);
+}
+
+#control5:checked~.slides {
+    transform: translateX(-2000px);
+}
+
+.slides {
+    height: inherit;
+    width: 4000px;
+    transition: 0.5s;
+}
+
+.slide {
+    background-size: cover;
+    /* background-position: горизонт вертикаль; */
+    /* height: inherit; */
+    display: inline-block;
+    height: 100%;
+    /* Занимает всю высоту контейнера */
+    width: 500px;
+    /* Ширина одного слайда равна ширине контейнера */
+    margin-right: -5px;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.slide h2 {
+    font-size: 42px;
+}
+
+.slide p {
+    font-size: 20px;
+}
+
+.slide span {
+    font-size: 36px;
+    font-weight: bold;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    position: absolute;
+    right: 20px;
+    top: 20px;
+}

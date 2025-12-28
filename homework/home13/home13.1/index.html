@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>Let's Talk 👋</h1>
+        <p>If you have any question or issue's to use our product. Fill the form below. We'll help you.</p>
+        <form action="/submit" method="POST">
+            <div class="first-el">
+                <label for="username">Your name</label>
+                <input type="text" id="username" name="username" placeholder="Enter your name" required>
+            </div>
+
+            <div class="second-el">
+                <label for="email">Your email</label>
+                <input type="text" id="email" name="email" placeholder="Enter your email" required>
+            </div>
+
+
+            <div class="third-el">
+                <label for="topic">Choose topic</label>
+                <select name="topic" placeholder="Select one topic">
+                    <option value="">Select one topic</option>
+                    <option>Math</option>
+                    <option>Physics</option>
+                    <option>Biology</option>
+                </select>
+            </div>
+
+
+            <div class="forth-el">
+                <label for="message">Message</label>
+                <textarea name="comment" cols="30" rows="5" placeholder="Write your message"></textarea>
+            </div>
+
+            <button class="submit-btn">Contact Us</button>
+        </form>
+    </div>
+</body>
+
+</html>

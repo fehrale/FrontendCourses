@@ -1,0 +1,48 @@
+h1 {
+    font-size: 18px;
+    font-weight: bold;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.text {
+    font-size: 16px;
+    line-height: 1.5;
+    /* красная строка */
+    text-indent: 15px;
+}
+
+/* это чтобы спаны были все не в строку, а в столбец, ибо изначально спан - строчный элемент */
+.bigText span {
+    display: block;
+}
+
+.bigText span:nth-child(1) {
+    font-style: italic;
+}
+
+.bigText span:nth-child(2) {
+    font-size: 18px;
+}
+
+.bigText span:nth-child(3) {
+    color: lightcoral;
+}
+
+.bigText span:nth-child(4) {
+    text-decoration: underline;
+    text-transform: lowercase;
+}
+
+.bigText span:nth-child(5)::first-letter {
+    font-size: 40px;
+    color: orange;
+}
+
+.lastText {
+    font-family: sans-serif;
+    text-align: center;
+    padding-top: 20px;
+    /* параметры: вправо вниз жирность цвет тени (ориц знач - в другую сторону) */
+    text-shadow: 0px 0px 3px black;
+}

@@ -1,0 +1,17 @@
+* {
+    background-color: rgb(255, 221, 191);
+}
+
+label {
+    font-weight: bold;
+}
+
+p {
+    width: 220px;
+    padding: 20px;
+    margin: 15px;
+    text-decoration: double;
+    text-indent: 15px;
+    text-align: justify;
+    border-left: 3px dotted blue;
+}

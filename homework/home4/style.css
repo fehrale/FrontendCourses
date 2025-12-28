@@ -18,3 +18,41 @@ p i {
 ul a {
     color: red;
 }
+
+/* дочерний селектор */
+p>strong {
+    color: indianred;
+}
+
+/* соседний селектор */
+p code+strong {
+    color: blue;
+}
+
+/* родственные селекторы */
+/* p~input {
+    color: chocolate;
+} */
+
+/* input[type="text"] {
+    background-color: darkmagenta;
+} */
+
+/* input[type] {
+    background-color: darkmagenta;
+} */
+
+/* псевдоселектор - при наведении закрашивается ячейка */
+input[type="text"]:hover {
+    background-color: darkmagenta;
+}
+
+/* курсор нам нем - меняет цвет */
+input[type="text"]:focus {
+    background-color: darkgreen;
+}
+
+/* нажатие на него - смена цвета */
+input[type="text"]:active {
+    background-color: dodgerblue;
+}

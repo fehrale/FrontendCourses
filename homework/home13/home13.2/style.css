@@ -1,0 +1,98 @@
+.container {
+    border: 1px solid red;
+    background-color: pink;
+    width: 500px;
+    height: 350px;
+}
+
+.menu {
+    border: 1px solid grey;
+    padding: 0 5px;
+    margin: 5px 0px 0px 0px;
+    border-radius: 10px;
+    width: 270px;
+    list-style: none;
+    text-align: center;
+}
+
+.menu li {
+    display: inline-block;
+    font-size: 8px;
+    /* Увеличил для лучшей читаемости */
+    margin: 0;
+    padding: 2px 3px;
+    border-right: 1px solid grey;
+    height: 10px;
+    line-height: 10px;
+    /* Выравнивание текста по вертикали */
+}
+
+/* Убираем правую границу у последнего элемента */
+.menu li:last-child {
+    border-right: none;
+}
+
+.image-container {
+    text-align: center;
+    width: 300px;
+    height: 90px;
+    margin-top: 10px;
+    margin-left: 3px;
+}
+
+.image-placeholder {
+    border: 1px solid grey;
+    background-color: grey;
+    width: 80px;
+    height: 80px;
+    display: inline-block;
+    margin-right: 5px;
+}
+
+.left-block {
+    border: 1px solid green;
+    display: inline-block;
+    margin: 10px 5px 10px 10px;
+    width: 150px;
+    height: 200px;
+    text-align: center;
+    vertical-align: top;
+}
+
+.left-block label {
+    display: block;
+    margin-top: 80px;
+}
+
+.right-block {
+    border: 1px solid blue;
+    display: inline-block;
+    margin: 10px;
+    width: 300px;
+    height: 200px;
+    text-align: center;
+    vertical-align: top;
+}
+
+.right-block label {
+    display: block;
+    width: 50px;
+    height: 20px;
+    margin-top: 50px;
+    margin-left: 120px;
+    margin-right: 120px;
+}
+
+.header {
+    border: 1px solid yellow;
+    text-align: center;
+    margin: 10px;
+    padding: 10px 0;
+}
+
+.footer {
+    border: 1px solid yellow;
+    text-align: center;
+    margin: 10px;
+    padding: 10px 0;
+}

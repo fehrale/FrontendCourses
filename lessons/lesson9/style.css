@@ -1,0 +1,95 @@
+.container {
+    box-shadow: 0 0 10px 1px grey;
+    border-radius: 5px;
+    width: 300px;
+    padding: 5px 5px 10px 5px;
+    display: none;
+}
+
+#btn-open {
+    border: none;
+    text-decoration: none;
+    padding: 5px;
+    border-radius: 3px;
+    margin-bottom: 20px;
+}
+
+#palitra:target {
+    display: block;
+}
+
+h3 {
+    background-color: rgb(209, 179, 237);
+    color: white;
+    padding: 5px;
+    margin: 0;
+    margin-bottom: 10px;
+    border-radius: 5px;
+}
+
+.item {
+    box-sizing: border-box;
+    width: 40px;
+    height: 40px;
+    background-color: red;
+    display: inline-block;
+    margin: 5px;
+    box-shadow: 2px 3px 10px 0.5px #aaa;
+
+}
+
+.container .item:nth-of-type(1) {
+    background-color: bisque;
+}
+
+.container .item:nth-of-type(2) {
+    background-color: rgb(230, 230, 230);
+}
+
+.container .item:nth-of-type(3) {
+    background-color: rgb(82, 200, 221);
+}
+
+.container .item:nth-of-type(4) {
+    background-color: rgb(227, 231, 93);
+}
+
+.container .item:nth-of-type(5) {
+    background-color: rgb(41, 95, 14);
+}
+
+.container .item:nth-of-type(6) {
+    background-color: rgb(85, 53, 13);
+}
+
+.container .item:nth-of-type(7) {
+    background-color: rgb(219, 39, 19);
+}
+
+.container .item:nth-of-type(8) {
+    background-color: rgb(174, 113, 38);
+}
+
+.container .item:nth-of-type(9) {
+    background-color: rgb(226, 174, 225);
+}
+
+.container .item:nth-of-type(10) {
+    background-color: rgb(90, 89, 88);
+}
+
+.container .item:nth-of-type(11) {
+    background-color: rgb(60, 49, 208);
+}
+
+.container .item:nth-of-type(12) {
+    background-color: rgb(144, 50, 124);
+}
+
+.container .item:nth-of-type(13) {
+    background-color: rgb(0, 0, 0);
+}
+
+.item:hover {
+    border: 5px solid violet;
+}

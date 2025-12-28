@@ -1,0 +1,35 @@
+ul li:first-child {
+    color: darksalmon;
+}
+
+ul li:nth-child(5),
+ul li:nth-child(7) {
+    color: blueviolet;
+}
+
+/* rкрасит все (а еще в скобочках можно писать формулы последовательностей, чтобы красить четные или нечетные */
+/* ul li:nth-child(n) {
+    color: darkred;
+} */
+
+p u:nth-child(2) {
+    color: coral;
+}
+
+p u:nth-of-type(2) {
+    color: cornflowerblue;
+}
+
+h4:after {
+    /* обязательное свойство для афтер */
+    content: ' Mew!';
+    color: aquamarine;
+}
+
+.yellow {
+    color: yellow;
+}
+
+#header5 {
+    box-shadow: 0 0 10px pink;
+}

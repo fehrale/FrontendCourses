@@ -1,0 +1,95 @@
+@import "variables";
+
+@function setColor($color) {
+    @return 0 0 10px 5px $color;
+}
+
+
+body {
+    @if ($theme ==dark) {
+        background-color: darkslategray;
+    }
+
+    @else {
+        background-color: bisque;
+    }
+}
+
+h1 {
+    box-shadow: setColor(red);
+    color: lightblue;
+    font-size: 22px;
+
+    span {
+        background-color: lightpink;
+    }
+}
+
+p {
+    box-shadow: setColor(green);
+    color: $color-text;
+
+    &:hover {
+        background-color: cornflowerblue;
+    }
+
+    b {
+        color: violet;
+        font-size: (16px + $increase-font) * 2;
+
+        &:active {
+            background-color: aqua;
+        }
+    }
+}
+
+.wrap {
+    // div:nth-child(2) {
+    //     color: red;
+    // }
+
+    // div:nth-child(5) {
+    //     color: red;
+    // }
+
+    @for $i from 1 through 5 {
+        @if ($i ==2) {
+            .item-#{$i} {
+                color: blue;
+            }
+        }
+
+        @else if ($i ==4) {
+            .item-#{$i} {
+                color: red;
+            }
+        }
+
+        @else {
+            .item-#{$i} {
+                color: green;
+            }
+        }
+    }
+}
+
+@mixin btn($color) {
+    border-radius: 20px;
+    background-color: $color;
+    padding: 5px 15px;
+}
+
+.box {
+    a {
+        @include btn(goldenrod);
+        text-decoration: none;
+        color: black;
+        display: inline-block;
+    }
+
+    button {
+        @include btn(red);
+        border: none;
+        cursor: pointer;
+    }
+}

@@ -1,0 +1,41 @@
+ul {
+    border: 1px solid grey;
+    border-radius: 10px;
+    margin: 0px auto;
+    padding: 0px 5px;
+    width: 470px;
+    list-style: none;
+}
+
+li {
+    display: inline-block;
+    text-transform: uppercase;
+    padding: 5px;
+    margin: 0;
+}
+
+li:nth-child(1) {
+    display: inline-block;
+    border-left: none;
+}
+
+li:nth-child(2) {
+    border-left: 1px solid grey;
+    border-right: 1px solid grey;
+}
+
+li:nth-child(3) {
+    border-right: 1px solid grey;
+}
+
+li:nth-child(4) {
+    border-right: 1px solid grey;
+}
+
+li:nth-child(5) {
+    border-right: 1px solid grey;
+}
+
+a {
+    text-decoration: none;
+}
