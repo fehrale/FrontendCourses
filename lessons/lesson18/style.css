@@ -1,0 +1,184 @@
+body {
+    margin: 0;
+    position: relative;
+}
+
+.open {
+    display: inline-block;
+    padding: 10px 15px;
+    background-color: rgb(219, 155, 155);
+    border-radius: 15px;
+    text-decoration: none;
+    color: #000;
+    margin: 10px 10px;
+}
+
+#open-modal:target {
+    display: block;
+}
+
+.overlay {
+    background-color: #000000af;
+    height: 100vh;
+    /* при скроле фон никуда не девается, а зафиксирован */
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    display: none;
+}
+
+.modal {
+    background-color: #fff;
+    border-radius: 10px;
+    padding: 10px 20px;
+    display: inline-block;
+    position: relative;
+    /* модальное окно посередине */
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.close {
+    text-decoration: none;
+    color: #000;
+    font-size: 28px;
+    font-weight: bold;
+    position: absolute;
+    top: 5px;
+    /* отступ сверху */
+    right: 15px;
+    /* отступ справа */
+    line-height: 1;
+    /* чтобы крестик был ровно по центру вертикали */
+}
+
+/* --------------------------------------------- */
+#checkbox1 {
+    /* отменяем дефолтный вид чекбокса */
+    appearance: none;
+    width: 20px;
+    height: 20px;
+    border: 1px solid pink;
+    border-radius: 3px;
+    /* показываем, что элемент кликабельный */
+    cursor: pointer;
+    position: relative;
+}
+
+#checkbox1:after {
+    content: '✓';
+    font-size: 15px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    display: none;
+}
+
+#checkbox1:checked::after {
+    display: block;
+}
+
+/* --------------------------------------------- */
+#toggle {
+    appearance: none;
+    width: 60px;
+    height: 25px;
+    background-color: lightgray;
+    border-radius: 15px;
+    cursor: pointer;
+}
+
+#toggle:checked {
+    background-color: rgb(56, 56, 199);
+    transition: 0.5s;
+}
+
+#toggle:after {
+    content: "";
+    position: absolute;
+    top: 91.5px;
+    left: 1px;
+    width: 25px;
+    height: 25px;
+    background-color: white;
+    border-radius: 50%;
+    box-shadow: 0 0 5px 1px #777;
+    transition: 0.5s;
+}
+
+#toggle:checked:after {
+    left: 45px;
+}
+
+/* ----------------------------------------------------- */
+
+.wrapper {
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    margin: 10px;
+    display: inline-block;
+}
+
+.item {
+    appearance: none;
+    width: 400px;
+    height: 60px;
+    background-color: antiquewhite;
+    position: relative;
+    margin-left: 0;
+    margin-top: 0;
+    margin-right: 0;
+    margin-bottom: -4px;
+    border-bottom: 1px solid #ddd;
+    display: block;
+}
+
+.item:before {
+    position: absolute;
+    top: 50%;
+    left: 20px;
+    transform: translateY(-50%);
+    font-weight: bold;
+    border-top-right-radius: 5px;
+    border-top-left-radius: 5px;
+}
+
+#item1::before {
+    content: "Accordin Item #1";
+}
+
+#item2::before {
+    content: "Accordin Item #2";
+}
+
+#item3::before {
+    content: "Accordin Item #3";
+}
+
+.item:after {
+    content: '↓';
+    font-size: 18px;
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.text {
+    width: 400px;
+    padding: 0 10px 10px;
+    /* чтобы пэдинги не расширяли размер текста */
+    box-sizing: border-box;
+    display: none;
+}
+
+.item:checked+.text {
+    display: block;
+}
+
+.item:checked:after {
+    content: "↑";
+}

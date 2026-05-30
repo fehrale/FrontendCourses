@@ -1,0 +1,123 @@
+body {
+    background-color: #1F1F1F;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.container {
+    background-color: #313037;
+    box-sizing: border-box;
+    display: inline-block;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    padding: 70px 90px;
+}
+
+.item {
+    margin-bottom: 20px;
+    width: 250px;
+    height: 50px;
+    text-align: center;
+    /* box-sizing: border-box; */
+    position: relative;
+}
+
+.item:last-child {
+    margin-bottom: 0;
+}
+
+.search {
+    background-color: #0092DD;
+}
+
+.search:hover {
+    background-color: #0071A9;
+    transition: 0.3s;
+}
+
+.read {
+    background-color: #FF6D52;
+}
+
+.read:hover {
+    background-color: #FF411E;
+    transition: 0.3s;
+}
+
+.email {
+    background-color: #CB7DB3;
+}
+
+.email:hover {
+    background-color: #BE5DA1;
+    transition: 0.3s;
+}
+
+.tel {
+    background-color: #076156;
+}
+
+.tel:hover {
+    background-color: #044d43;
+    transition: 0.3s;
+}
+
+a {
+    text-decoration: none;
+    color: #fff;
+    display: inline-block;
+    margin-top: 15px;
+    margin-right: 20px;
+}
+
+.img {
+
+    display: inline-block;
+    height: 50px;
+    width: 50px;
+    position: absolute;
+    right: 0;
+}
+
+.glass {
+    background-color: #0084C7;
+}
+
+.fa-magnifying-glass:hover {
+    transform: scale(1.3);
+    transition: 0.3s;
+}
+
+.arrow {
+    background-color: #F05E46;
+}
+
+.fa-angle-right:hover {
+    transform: translateX(10px);
+    transition: 1s;
+}
+
+.envelope {
+    background-color: #B670A2;
+}
+
+.fa-envelope:hover {
+    transform: scaleY(1.2) scaleX(0.8) rotate(15deg);
+    transition: 0.5s;
+}
+
+.phone {
+    background-color: #09554A;
+}
+
+.fa-phone:hover {
+    transform: scaleY(1.2) scaleX(0.8) rotate(10deg);
+    transition: 0.3s;
+}
+
+i {
+    color: #fff;
+    box-sizing: border-box;
+    margin-top: 15px;
+}

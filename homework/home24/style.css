@@ -1,0 +1,35 @@
+.list1 {
+    padding: 0;
+    list-style: none;
+    border: 1px solid red;
+    /* чтобы применять флекс, всегда должен быть родитель, к которому мы пишем это свойство */
+    display: flex;
+    /* выравнивание элементов по горизонтали - вдоль главной оси */
+    /* justify-content: space-around; */
+
+
+    /* расположение в ряд или в строку  - задает главную ось - горизонтальную млм вертикальную*/
+    flex-direction: row;
+    /* height: 300px; */
+
+
+    /* управляет вертикалью или горизонталью в зависимоти от того, как мы задали главную ось - роу или колумн */
+    /* align-items: center; */
+
+    width: 500px;
+    /* если сжмаем окно, то элементы переносятся */
+    flex-wrap: wrap;
+    align-content: center;
+
+}
+
+li {
+    height: 160px;
+    width: 170px;
+    border: 1px solid black;
+    background-color: aliceblue;
+}
+
+li:first-child {
+    order: 1;
+}

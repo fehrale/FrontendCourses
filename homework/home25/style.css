@@ -1,0 +1,159 @@
+body,
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body>* {
+    padding: 0 50px;
+}
+
+header {
+    /* linear-gradient(rgba(255, 255, 255, 0.8), rgba(255, 255, 255, 0.3)) */
+    background-image: url(img/img.jpg);
+    background-position: -10px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    /* когда работаем с флекс, задаем размеры */
+    height: 350px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+}
+
+.header__top {
+    display: flex;
+    justify-content: space-between;
+}
+
+.header__top h2 {
+    color: #eee;
+}
+
+.header__top ul {
+    list-style: none;
+    display: flex;
+    flex-direction: row;
+    padding: 0;
+    width: 450px;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    align-content: space-between;
+}
+
+.header__top a {
+    text-decoration: none;
+    color: #000;
+    background-color: rgb(152, 161, 161);
+    font-weight: bold;
+    font-size: 14px;
+    /* пэдинги некорректно работают со строчными элементами, поэтому пишем инлайн-блок */
+    display: inline-block;
+    padding: 5px 15px;
+    border-radius: 4px;
+}
+
+.header__top a:hover {
+    color: #eee;
+    background-color: #aaa;
+}
+
+header h1 {
+    border: 1px solid red;
+    /* width: 340px; */
+    text-align: center;
+}
+
+header>a {
+    text-align: center;
+    text-decoration: none;
+    color: #eee;
+    background-color: #aaa;
+    font-weight: bold;
+    font-size: 14px;
+    /* пэдинги некорректно работают со строчными элементами, поэтому пишем инлайн-блок */
+    display: inline-block;
+    padding: 5px 15px;
+    border-radius: 4px;
+    /* позволяет уменьшать до нужной шириины элемент */
+    align-self: center;
+}
+
+section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 500px;
+    justify-content: space-around;
+}
+
+.content {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    flex-wrap: wrap;
+}
+
+.content-item {
+    background-color: #eee;
+    border-radius: 4px;
+    width: 250px;
+    height: 450px;
+    display: flex;
+    flex-direction: column;
+    padding: 5px;
+    justify-content: spaxce-between;
+}
+
+.content-item a {
+    text-align: center;
+    text-decoration: none;
+    color: #eee;
+    background-color: #aaa;
+    font-weight: bold;
+    font-size: 14px;
+    /* пэдинги некорректно работают со строчными элементами, поэтому пишем инлайн-блок */
+    display: inline-block;
+    padding: 5px 15px;
+    border-radius: 4px;
+    align-self: flex-start;
+}
+
+footer {
+    display: flex;
+    height: 200px;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #000;
+}
+
+footer * {
+    color: #fff;
+}
+
+footer p {
+    width: 500px;
+}
+
+form {
+    width: 250px;
+}
+
+form input[type="email"] {
+    width: 250px;
+    margin: 7px 0;
+}
+
+input[type="submit"] {
+    text-align: center;
+    text-decoration: none;
+    color: #eee;
+    background-color: #aaa;
+    font-weight: bold;
+    font-size: 14px;
+    /* пэдинги некорректно работают со строчными элементами, поэтому пишем инлайн-блок */
+    display: inline-block;
+    padding: 5px 15px;
+    border-radius: 4px;
+    align-self: flex-start;
+}

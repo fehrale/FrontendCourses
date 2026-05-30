@@ -1,0 +1,179 @@
+.container {
+    /* border: 1px solid red; */
+    display: inline-block;
+    box-sizing: border-box;
+    padding: 20px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-family: 'Onest', arial, sans-serif;
+}
+
+.advertisment {
+    /* border: 1px solid red; */
+}
+
+.photo {
+    /* border: 1px solid black; */
+    position: relative;
+    margin: 0 auto;
+    width: 250px;
+    height: 300px;
+}
+
+.ugg__main {
+    border-radius: 15px;
+    cursor: pointer;
+}
+
+.open {
+    position: absolute;
+    top: 15px;
+    left: 10px;
+}
+
+.fa-image {
+    background-color: #fff;
+    padding: 5px;
+    border-radius: 5px;
+    color: black;
+}
+
+.like {
+    position: absolute;
+    top: 15px;
+    right: 10px;
+}
+
+.fa-heart {
+    background-color: #fff;
+    padding: 5px;
+    border-radius: 5px;
+    color: black;
+}
+
+.sale {
+    position: absolute;
+    bottom: 8px;
+    left: 8px;
+    background-color: #F1117E;
+    color: #fff;
+    padding: 3px;
+    border-radius: 10px;
+}
+
+.fa-fire {
+    transform: scaleX(-1);
+}
+
+.info {
+    /* border: 1px solid red; */
+    margin-top: 5px;
+}
+
+.new__price,
+.old__price,
+.discont,
+.star,
+.comments {
+    display: inline-block;
+    /* border: 1px solid green; */
+}
+
+.new__price {
+    font-size: 20px;
+    color: #F1117E;
+    font-weight: 700;
+}
+
+.old__price {
+    font-size: 12px;
+    color: #BDC7D5;
+    text-decoration: line-through;
+    font-weight: 600;
+}
+
+.discont {
+    font-size: 12px;
+    color: #F1117E;
+    font-weight: 600;
+}
+
+
+.name {
+    /* border: 1px solid green; */
+    display: block;
+    margin: 5px 0 7px 0;
+}
+
+.name a {
+    text-decoration: none;
+    color: black;
+}
+
+.name a:hover {
+    color: #4486ff;
+}
+
+.star {
+    font-size: 14px;
+    font-weight: 400;
+    margin-right: 4px;
+}
+
+.fa-star {
+    color: #FFA500;
+}
+
+.comments {
+    font-size: 14px;
+    color: #b0b8c5;
+    font-weight: 400;
+}
+
+#open-modal:target {
+    display: block;
+}
+
+.overlay {
+    background-color: #d9d9d9cf;
+    /* при скроле фон никуда не девается,
+    а зафиксирован  */
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 800px;
+    height: 800px;
+    display: none;
+}
+
+.box {
+    display: inline-block;
+    box-sizing: border-box;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.ugg {
+    background-color: #ffffffcd;
+    padding: 50px 150px;
+    border-radius: 6%;
+}
+
+.close {
+    text-decoration: none;
+    color: #69727B;
+    position: absolute;
+    right: 15%;
+    top: 23%;
+}
+
+.fa-xmark {
+    padding: 10px 13px;
+    background-color: #EAEEF2;
+    border-radius: 100%;
+}

@@ -1,0 +1,71 @@
+.box5 {
+    width: 300px;
+    height: 150px;
+    border: 1px solid black;
+}
+
+.box5:hover {
+    background-color: violet;
+    width: 500px;
+}
+
+.box6 {
+    width: 200px;
+    height: 150px;
+    border: 1px solid red;
+    transition: 0.5s;
+}
+
+.box6:hover {
+    /* transform: translateX(100px); */
+    /* увеличение в размерах (высоте - Y, ширине - X) */
+
+    /* transform: scaleX(2); */
+
+    /* повороты относительно осей (вокруг X и Y ) */
+    /* transform: rotatex(180deg); */
+
+    /* искажение */
+    /* transform: skewX(-30deg); */
+
+    transform: skew(10deg, 5deg) rotate(45deg);
+}
+
+.box7 {
+    width: 100px;
+    height: 100px;
+    border: 1px solid black;
+    animation-name: rotate;
+    animation-duration: 2s;
+    animation-delay: 1s;
+    animation-iteration-count: infinite;
+}
+
+@keyframes rotate {
+    0% {
+        background-color: burlywood;
+    }
+
+    50% {
+        background-color: aqua;
+    }
+
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+.box8 {
+    width: 30px;
+    height: 50px;
+    background-color: brown;
+    animation: move 2s infinite;
+    animation-direction: reverse;
+    animation-direction: alternate-reverse;
+}
+
+@keyframes move {
+    100% {
+        transform: translateX(400px);
+    }
+}

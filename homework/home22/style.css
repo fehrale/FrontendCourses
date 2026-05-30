@@ -1,0 +1,57 @@
+body {
+    background-color: rgb(28, 28, 28);
+}
+
+a {
+    text-decoration: none;
+    color: #fff;
+    padding: 40px 90px;
+    border: 1px solid #338033;
+    border-radius: 4px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    /* ничего не выходить за пределы этого элемента */
+    overflow: hidden;
+    font-weight: bold;
+    font-size: 42px;
+    background-image: linear-gradient(to right, gold, lightblue);
+    /* обрезанре градиента по контенту  */
+    background-clip: text;
+    /* webkit - приставка для браузеров */
+    -webkit-text-fill-color: transparent;
+}
+
+a:hover {
+    background-color: #338033;
+}
+
+a::before {
+    content: '';
+    position: absolute;
+    background-color: #fff;
+    width: 30px;
+    height: 100px;
+    transform: rotate(30deg);
+    top: 0;
+    left: -80px;
+    filter: blur(25px);
+    transition: 0.5s;
+    /* движется бесконечно */
+    animation: move 1.5s infinite;
+    /* движется туда-сбда как маятник */
+    animation-direction: alternate;
+}
+
+/* a:hover:before {
+    transform: translateX(400px) rotate(30deg);
+} */
+
+
+/* к анимации */
+@keyframes move {
+    100% {
+        transform: translateX(400px) rotate(330deg);
+    }
+}

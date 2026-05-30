@@ -1,0 +1,104 @@
+body {
+    background-color: rgb(248, 92, 64);
+    font-family: sans-serif;
+}
+
+.container {
+    /* position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%); */
+    /* box-sizing: border-box; */
+    margin: 0 auto;
+    width: 600px;
+    position: relative;
+}
+
+ul {
+    list-style: none;
+    padding-left: 0;
+    text-align: center;
+}
+
+li {
+    display: inline-block;
+    margin-left: -5px;
+}
+
+ul li:first-child a {
+    border-radius: 15px 0 0 15px;
+}
+
+ul li:last-child a {
+    border-radius: 0 15px 15px 0;
+}
+
+li a:hover {
+    background-color: #782718;
+}
+
+a {
+    background-color: #d4553e;
+    text-decoration: none;
+    color: #fff;
+    padding: 5px 15px;
+    display: inline-block;
+}
+
+h1 {
+    text-align: center;
+    color: #fff;
+    font-size: 64px;
+}
+
+.border {
+    border-bottom: 6px dotted #782718;
+    width: 450px;
+    margin: 0 auto;
+}
+
+p {
+    color: #fff;
+    font-size: 32px;
+    width: 300px;
+    margin: 20px auto;
+    text-align: center;
+    line-height: 45px;
+}
+
+.box {
+    /* текст инлайн воздействует с инлайн блоками и текстом */
+    text-align: center;
+    margin-top: 20px;
+}
+
+.btn {
+    /* прозрачный фон */
+    background-color: rgba(0, 0, 0, 0);
+    border: 1px solid #fff;
+    /* 1 аргумент - за смещение вправа 
+    2 аргумент - за смещение вниз 
+    3 аргумент - радиус размытия 
+    4 аргумент - толщина границы 
+    цвет */
+    box-shadow: 2px 2px 3px #782718;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    margin: 15px 0;
+}
+
+img {
+    position: absolute;
+}
+
+img:first-of-type {
+    bottom: -120px;
+    left: -200px;
+}
+
+img:last-of-type {
+    bottom: -30px;
+    right: -200px;
+    /* отзераливаем изобр */
+    transform: scaleX(-1);
+}

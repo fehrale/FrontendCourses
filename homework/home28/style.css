@@ -1,0 +1,12 @@
+.item1 {
+    height: 200px;
+    background-color: rgb(79, 146, 205);
+}
+
+/* меньше или равно 800
+а мин виз - от минимального и больше */
+@media screen and (max-width:800px) {
+    .item1 {
+        background-color: burlywood;
+    }
+}

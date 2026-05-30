@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <form action="/submit" method="POST">
+
+        <div class="form__top">
+            <a href="#" class="form__top-link active">Sign in</a>
+            <a href="#" class="form__top-link">Join us</a>
+        </div>
+
+        <div class="form__center">
+            <label for="username" class="form__username">Username</label>
+            <input type="text" id="username" name="username" class="form__username">
+
+            <label for="password" class="form__password">Password</label>
+            <input type="password" id="password" name="password" class="form__password">
+
+            <div class="form__checkbox">
+                <input type="checkbox" id="checkbox" name="checkbox">
+                <label for="checkbox">Keep me signed in</label>
+            </div>
+
+            <a href="#" class="form__btn">Sign in</a>
+
+
+            <div class="form__bottom">
+                <a href="#" class="form__bottom-link">Forgot password</a>
+                <a href="#" class="form__bottom-link">Create an account</a>
+            </div>
+        </div>
+    </form>
+</body>
+
+</html>

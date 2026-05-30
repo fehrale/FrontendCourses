@@ -1,0 +1,67 @@
+.box {
+    border: 1px solid black;
+    margin: 100px;
+}
+
+.item {
+    width: 300px;
+    height: 40px;
+    background-color: pink;
+    border: 1px solid violet;
+    margin-bottom: 10px;
+    margin: 0 auto;
+    position: absolute;
+}
+
+.rel {
+    /* relative относительно - место за элементом закрепляется */
+    /* position: relative;
+    top: 50px; 
+    /* top: 0; left: 0; базовые позиции  */
+}
+
+.box {
+    position: relative;
+}
+
+.abs {
+    /* absolute - место за элементом не сохраняется. на его место встают другие, а он сам вытесняется
+    Родителю всегда  position: relative;*/
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+
+.items1 {
+    background-color: aqua;
+    z-index: 1;
+}
+
+.items2 {
+    left: 25px;
+    background-color: pink;
+    z-index: 2;
+}
+
+.items3 {
+    left: 50px;
+    background-color: blueviolet;
+    z-index: 3;
+}
+
+.items4 {
+    left: 80px;
+    background-color: rgb(139, 200, 158);
+    z-index: -4;
+}
+
+.item1 {
+    width: 90px;
+    /* всем остальным элементам плевать на этот 
+    то есть при прокрытке элемент всегда остается на одном месте */
+    position: fixed;
+    bottom: 0;
+    right: 0;
+    z-index: -1;
+}

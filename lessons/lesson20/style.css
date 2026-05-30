@@ -1,0 +1,44 @@
+.box {
+    border: 2px solid blue;
+    padding: 5px;
+    display: grid;
+    height: 250px;
+}
+
+.item {
+    background-color: rgb(197, 169, 135);
+    border: 1px solid black;
+    padding: 10px;
+}
+
+.box .item:nth-child(1) {
+    /* это свойство позволяет сказать, каких размеров будет какой-то айтем */
+    grid-column: 1/2;
+}
+
+.box .item:nth-child(2) {
+    /* второй айтем начинается со второй вертикальной линии и заканчивается на третьей вертикальной линии */
+    grid-column: 2/3;
+}
+
+.box .item:nth-child(3) {
+    grid-row: 1/3;
+}
+
+.box .item:nth-child(4) {
+    grid-row: 2/4;
+}
+
+.box1 {
+    display: grid;
+    /* задает ширину  элементам */
+    grid-template-columns: 100px 200px 300px;
+    /* задает трем элементам ширину */
+    grid-template-columns: repeat(3, 150px);
+}
+
+
+.elem {
+    background-color: pink;
+    border: 1px solid black;
+}
